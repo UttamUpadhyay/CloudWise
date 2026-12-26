@@ -3,8 +3,8 @@
 ## 1. Project Overview
 
 - **Project Name:** CloudWise
-- **Student Name:** `[YOUR_FULL_NAME]`
-- **University Roll Number:** `[YOUR_ROLL_NUMBER]`
+- **Student Name:** `Uttam Upadhyay`
+- **University Roll Number:** `2500320101270`
 - **Problem Chosen:** Problem 2 — CloudWise: A Service-Model and Cost Advisor
 - **Summary:** Intelligent cloud service-model advisor, 5-option cost comparator, and 24-hour auto-scaling simulator for startups.
 
