@@ -112,8 +112,8 @@ npm run dev
 
 ## 7. Important Links
 
-- **Live Frontend URL:** `[PLACEHOLDER — Add deployed Vercel URL]`
-- **Backend `/health` URL:** `[PLACEHOLDER — Add deployed https://<app>.vercel.app/health URL]`
+- **Live Frontend URL:** `https://cloudwise-coral.vercel.app/`
+- **Backend `/health` URL:** `https://cloudwise-coral.vercel.app/health`
 - **GitHub Repository:** `https://github.com/UttamUpadhyay/CloudWise`
 - **Demo Video (2–3 min):** `[PLACEHOLDER — Add unlisted YouTube or Google Drive link]`
 
